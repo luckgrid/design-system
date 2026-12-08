@@ -38,6 +38,12 @@
 
 **Alternatives:** add draft docs into the consumer release (risks implicit promises and broken references); place plans only in application workspaces (knowledge divergence). **Confidence:** high. **Promotion gate:** explicit packaging and consumer contract review.
 
+## TUI-007 — One presentation contract for CLI, TUI and shell themes
+
+**Proposed (owner direction, 2026-12-08):** Extend the semantic roles and token projection beyond interactive TUI to non-interactive CLI output and to generated themes for terminals, prompts, editors, pagers and diff views. Achieve consistency through shared optional crates built on established CLI and TUI libraries, not per-tool styling. Keep any registry of tools out of the Design System.
+
+**Alternatives:** each tool styles its own output (drift); a single CLI framework mandated for every consumer (over-coupling); TUI-only scope (CLI output and shell themes stay inconsistent). **Confidence:** medium; the CLI output conventions need a survey of current consumer output first. **Promotion gate:** the same conventions shown in two materially different command-line tools, plus one generated terminal theme verified against the token contrast probes.
+
 ## Questions to answer in later sessions
 
 1. Should the longer-term authoritative source become a neutral typed schema generating CSS, or remain CSS with a validated Rust projection? What are the costs to current browser/theming contracts?

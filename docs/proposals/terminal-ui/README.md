@@ -49,3 +49,13 @@ Research -> measured prototype -> two materially different consumers -> reviewed
 
 No runtime, dependency or styling change is authorized by these documents. Every choice in [decisions.md](decisions.md) remains proposed until owner acceptance and consumer evidence.
 
+## Owner direction (2026-12-08): CLI output, shell themes and shared libraries
+
+The owner wants this proposal's scope widened from interactive TUI patterns to every terminal surface, so that output stays consistent across tools. The direction is recorded here; the change discipline above still applies, and nothing is accepted.
+
+- **CLI output patterns:** shared conventions for non-interactive output. These cover status words and their roles, tables and lists, human and machine (JSON) forms of the same result, color with `NO_COLOR` and no-TTY fallbacks, progress for long runs, and errors with exit codes. Consistency should come from established CLI libraries and frameworks rather than per-tool styling.
+- **Shared libraries and utilities:** optional Rust crates that project the tokens into terminal styles for CLI and TUI consumers (help output, tables, status lines, Ratatui), so tools reuse one implementation.
+- **Themes for the shell and lower layers:** terminal, prompt, editor, pager and diff themes generated from the same semantic tokens, shared with other style domains.
+- **Interfaces:** presentation contracts (output roles, component behavior, theme schemas) belong here. A registry of tools does not: it belongs to the tools workspace, and resource catalogs stay with their owners.
+- **Consumers to validate against:** Workbench and Workstation command-line tools, the tools workspace, Prompt-TUI, wiki-reader, and the planned GPUI work interface. That last one partly answers open question 5 in the [decision register](decisions.md).
+

@@ -40,9 +40,9 @@
 
 ## TUI-007 — One presentation contract for CLI, TUI and shell themes
 
-**Proposed (owner direction, 2026-12-08):** Extend the semantic roles and token projection beyond interactive TUI to non-interactive CLI output and to generated themes for terminals, prompts, editors, pagers and diff views. Achieve consistency through shared optional crates built on established CLI and TUI libraries, not per-tool styling. Keep any registry of tools out of the Design System.
+**Proposed (owner direction, 2026-12-08):** Extend the semantic roles and token projection beyond interactive TUI to the human-readable presentation of non-interactive CLI output and to generated themes for terminals, prompts, editors, pagers and diff views. The Design System owns semantic roles, presentation conventions and theme projections. Each consumer owns its commands, result data and machine-readable schema, exit-code meanings, side effects and operational behavior, and machine output carries no presentation. The tools workspace owns tool discovery, any registry and generic tool implementations. Conventions are applied through established CLI and TUI libraries, not per-tool styling, and must be usable without a Design System crate. An optional shared styling library comes only after the evidence below and a separate packaging decision (as in TUI-006); this proposal changes no export, token or release inventory. See the [ownership table](README.md#owner-direction-2026-12-08-cli-output-shell-themes-and-shared-libraries).
 
-**Alternatives:** each tool styles its own output (drift); a single CLI framework mandated for every consumer (over-coupling); TUI-only scope (CLI output and shell themes stay inconsistent). **Confidence:** medium; the CLI output conventions need a survey of current consumer output first. **Promotion gate:** the same conventions shown in two materially different command-line tools, plus one generated terminal theme verified against the token contrast probes.
+**Alternatives:** each tool styles its own output (drift); a single CLI framework mandated for every consumer (over-coupling); Design System conventions that also fix result schemas or exit codes (takes over consumer behavior); TUI-only scope (CLI output and shell themes stay inconsistent). **Confidence:** medium; the CLI output conventions need a survey of current consumer output first. **Promotion gate:** the same conventions shown in two materially different command-line consumers, with redirected plain and JSON stdout free of ANSI sequences, progress and diagnostics on stderr, correct `NO_COLOR` and no-TTY behavior, and each consumer's exit codes and result schema unchanged against its own pre-trial baseline; plus one generated terminal theme whose role mapping is checked against `tokens.tsv` and whose contrast is verified after quantization to 256, 16 and monochrome. These gates are independent of the TUI gates in TUI-003 to TUI-005: evidence for one does not satisfy the other. Planning documents are not evidence of implementation.
 
 ## Questions to answer in later sessions
 
@@ -54,6 +54,7 @@
 6. Can existing ratcn/ratatui components be used as dependencies, or does source-copy maintenance better fit audited/pinned releases?
 7. Who owns token generation and versioning if terminals add additional roles such as status/pending/focus border that current CSS tokens do not express?
 8. What explicit owner acceptance and new ADR format should mark these proposals as decided?
+9. If an optional terminal styling library is earned (TUI-007), does it live in this repository's `adapters/` beside the Tailwind adapter, or in the tools workspace as a consumer of the projection? Who packages and distributes generated themes to stations?
 
 See the [roadmap](verification-and-roadmap.md) and [source ledger](sources.md).
 

@@ -65,7 +65,7 @@ A future native desktop implementation may share role names and pattern specs; i
 - **Editing:** direct textarea trial, ratcn if interaction-control reuse is demonstrated.
 - **Theme:** typed palette first; Opaline design reference; ratatui-style CSS-like experiment.
 - **Cross-renderer architecture:** docs/contracts first; gronke/GPUI, Zed's `ui` crate and gpui-component research only.
-- **CLI commands and exports:** consumer-owned; not a Design System component concern.
+- **CLI commands and exports:** consumer-owned; not a Design System component concern. Proposed [TUI-007](decisions.md#tui-007--one-presentation-contract-for-cli-tui-and-shell-themes) adds presentation conventions for their human-readable output only, never commands, result schemas or exit semantics.
 
 ## Versions observed at this research cut
 

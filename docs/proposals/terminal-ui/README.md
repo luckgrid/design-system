@@ -68,3 +68,8 @@ The owner wants this proposal's scope widened from interactive TUI patterns to e
 
 **Consumers to validate against:** Workstation and Workbench commands, tools in the planned tools workspace, Prompt-TUI, wiki-reader, and the planned GPUI work interface. The tools workspace and the GPUI work interface do not exist yet. A planned GPUI consumer bears on open question 5 in the [decision register](decisions.md), which stays open until that consumer exists.
 
+## Lineage and bounded proof
+
+The shared UI/config packages in [LG Gnosys](https://github.com/luckgrid/lg-gnosys) and Luna's CSS shared between interactive and static applications are historical evidence for portable presentation, not requirements to adopt those stacks. The current web release remains the independent consumer boundary; Site System's pinned CSS consumption is a different proof from terminal role projection. Terminal, web and future native consumers may share meanings without sharing a framework, runtime or release cadence.
+
+For the TUI-007 CLI trial, inventory existing commands before building a styling library. [µWiki](https://github.com/luckgrid/uwiki) already documents equivalent human/JSON facts, stdout/stderr separation, exit codes and no-color behavior; it is a useful candidate comparison with a Workstation command, not evidence of adoption or permission to change either tool. Keep the two-consumer and generated-theme gates in the roadmap. Prefer existing renderer libraries, with no new shared dependency until the small proofs justify one.

@@ -45,6 +45,16 @@
 - Only if a concrete GPUI/other native application exists, trial the *same* semantics and pattern checks in a GUI implementation. Maintain separate native accessibility and rendering evidence.
 - No scheduled work or runtime dependency otherwise.
 
+## CLI output and generated themes track (TUI-007)
+
+This track follows the [2026-12-08 owner direction](README.md#owner-direction-2026-12-08-cli-output-shell-themes-and-shared-libraries). It runs beside M2 and M3 and has its own gates: CLI evidence does not satisfy a TUI milestone, and TUI evidence does not satisfy a CLI stage. Throughout, each consumer keeps its commands, result schema, exit semantics and side effects; a trial changes only presentation.
+
+- **C0 — Planning (luckgrid/design-system#36):** record the direction, the ownership split and these gates. No export, token, theme or inventory change. **Stop:** owner review of the draft.
+- **C1 — Survey:** record the current output of at least two materially different consumers, for example a Workstation shell command and a Rust tool. Note streams, colors, status words, tables, progress, exit codes and any JSON form as facts the consumer owns, not as Design System contracts. **Done when:** draft conventions cite observed output. **Stop:** owner chooses which conventions to trial.
+- **C2 — Conventions trial:** apply the same conventions in both consumers, each in its own repository and PR. Capture a pre-trial baseline first. **Done when:** redirected plain and JSON stdout carry no ANSI sequences and stay byte-stable for the same input; progress and diagnostics go to stderr; `NO_COLOR` and no-TTY runs keep every status distinguishable by text or glyph; each consumer's exit codes and result schema match its baseline. **Stop:** decide whether a shared library would reduce real duplication.
+- **C3 — Generated theme proof:** after M1's projection table exists, generate one terminal theme from it. **Done when:** the role mapping is checked against `tokens.tsv` the way `ds-check tailwind` checks its table, contrast is verified after quantization to 256, 16 and monochrome in light and dark terminals, and unsupported roles are documented omissions. The theme is a derivative fixture; installing it stays with the environment's owner.
+- **C4 — Optional styling library (separate decision):** only if C2 shows the duplication, propose crate home ([question 9](decisions.md#questions-to-answer-in-later-sessions)), dependencies, feature flags and packaging through the same review as M4. No crate or export exists before that decision.
+
 ## Cross-cutting test checklist
 
 | Concern | Minimum evidence |
@@ -54,7 +64,9 @@
 | Keyboard | complete navigation and activation without pointer; disabled, modal, cancel and focus restoration |
 | Layout | widths 40/80/120+ columns, shallow screen, resize while editing, scroll and selection preservation |
 | Text | CJK, emoji, combining graphemes, long strings, bidi/IME where relevant; terminal-cell width correctness |
-| Output | deterministic plain/JSON CLI bytes, stdout versus stderr separation, no ANSI when redirected |
+| Output | deterministic plain/JSON CLI bytes, stdout versus stderr separation, no ANSI when redirected, `NO_COLOR` and no-TTY behavior |
+| Consumer semantics | exit codes, result schema and side effects unchanged against the consumer's pre-trial baseline (TUI-007) |
+| Generated theme | role mapping checked against `tokens.tsv`; contrast after quantization in light and dark terminals; documented omissions (TUI-007) |
 | Trust boundary | sanitize terminal escape/control strings, untrusted input and errors, zero implicit clipboard reads/writes |
 | Lifecycle | terminal state restoration after normal completion, signal/cancel, error/panic where recoverable |
 | Assistive tech | explicitly tested environment/screen reader where supported, with recognized gaps and linear fallback |

@@ -1,0 +1,17 @@
+{
+  "schema_version": "findings/0.1",
+  "tool": "rs-validate",
+  "tool_version": "0.1.0",
+  "command": "data",
+  "ok": true,
+  "partial": false,
+  "exit_code": 0,
+  "strict": false,
+  "counts": {
+    "checked": 16,
+    "skipped": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "findings": []
+}

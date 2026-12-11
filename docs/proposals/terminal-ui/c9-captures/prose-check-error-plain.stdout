@@ -1,0 +1,16 @@
+docs/disclosure.md:6:9: error disclosure.address: an IP address or CIDR; never record addresses (use a documentation range like 192.0.2.0/24 in examples)
+docs/disclosure.md:7:4: error disclosure.home-path: a personal home path; use ~ or a placeholder such as /Users/<name>
+wiki/bad.md:1: error frontmatter.required: missing required key 'summary'
+wiki/bad.md:2: error id.pattern: id 'fx-bad' does not match ^[A-Z][A-Z0-9]*(-[A-Z0-9]+)+$
+wiki/bad.md:2: error id.prefix: id 'fx-bad' does not start with FX-
+wiki/bad.md:5: error frontmatter.status: status 'wip' is not one of: draft, proposed, accepted, active, done, deferred, superseded, historical
+wiki/bad.md:7: error frontmatter.date-order: updated 2026-12-09 is before created 2026-12-10
+wiki/bad.md:8: error id.reference: 'related' entry 'wiki/good.md' is not a page ID; it holds IDs, never slugs or paths
+wiki/bad.md:8: error id.unresolved: 'FX-MISSING' names no page in the checked set
+wiki/bad.md:9: warning frontmatter.unknown-key: key 'owner' is not in the page profile
+wiki/duplicate.md:2: error id.duplicate: id 'FX-GOOD' is also used by wiki/good.md
+wiki/duplicate.md:7: error frontmatter.date: 'created' must be a plain date (YYYY-MM-DD); a note goes in a YAML comment
+wiki/duplicate.md:9: error id.reference: 'related' must be a list of page IDs
+wiki/good.md:2: error id.duplicate: id 'FX-GOOD' is also used by wiki/duplicate.md
+wiki/no-front-matter.md:1: error frontmatter.missing: page has no front matter; every page except a README carries the profile
+prose-check: 8 files; errors 14, warnings 1, suggestions 0; vale off; fail

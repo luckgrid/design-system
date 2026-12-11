@@ -42,7 +42,7 @@ TH-45: infrastructure and system-wide goals before individual products. Design S
 
 | ID | Severity | Finding | Disposition |
 | --- | --- | --- | --- |
-| DS-R03 | medium (survey) | Output modes, `NO_COLOR`, escape and clipboard safety for available CLIs | Recorded in [c9-output-survey.md](../proposals/terminal-ui/c9-output-survey.md); `site-kit`/`wb` still open |
+| DS-R03 | medium (survey) | Output modes, `NO_COLOR`, escape and clipboard safety for available CLIs | Recorded in `docs/proposals/terminal-ui/c9-output-survey.md`; `site-kit`/`wb` still open |
 | DS-R04 | low (architecture) | WI should consume tool contracts and presentation roles directly; no mandatory DS adapter | Recorded in the same survey |
 | DS-R05 | nit | Repository still lacks a visible `wiki/` tree (TH-55) | Defer; do not invent a second knowledge root in this PR |
 

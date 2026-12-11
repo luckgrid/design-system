@@ -1,0 +1,7 @@
+name=rs-validate-success-plain
+cwd=/agent/repos/resources-system
+argv=/agent/repos/resources-system/target/debug/rs-validate data .
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

@@ -1,0 +1,7 @@
+name=prose-check-error-plain
+cwd=/tmp/c9-survey
+argv=/agent/repos/writing-system/target/debug/prose-check --vale off /agent/repos/writing-system/crates/prose-check/tests/fixtures/basic
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=1

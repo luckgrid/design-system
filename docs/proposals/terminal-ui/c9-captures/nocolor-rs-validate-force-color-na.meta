@@ -1,0 +1,8 @@
+name=nocolor-rs-validate-force-color-na
+cwd=/agent/repos/resources-system
+argv=/agent/repos/resources-system/target/debug/rs-validate data --force-color .
+env_file=/tmp/c9-survey/nocolor/env-set-1.env
+env.NO_COLOR=1
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=2

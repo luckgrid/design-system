@@ -1,0 +1,8 @@
+name=nocolor-markdown-index-unset
+cwd=/tmp/c9-survey
+argv=/agent/repos/tools/target/debug/markdown-index build /tmp/c9-survey/fixtures/md-index-ok --db /tmp/c9-survey/scratch/nocolor-unset.sqlite
+env_file=/tmp/c9-survey/nocolor/env-unset.env
+env.# NO_COLOR deliberately unset by capture harness
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

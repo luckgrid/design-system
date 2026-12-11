@@ -1,0 +1,7 @@
+name=markdown-index-help
+cwd=/tmp/c9-survey
+argv=/agent/repos/tools/target/debug/markdown-index --help
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

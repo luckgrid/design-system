@@ -1,0 +1,8 @@
+name=nocolor-prose-check-set-1
+cwd=/tmp/c9-survey
+argv=/agent/repos/writing-system/target/debug/prose-check --vale off /agent/repos/writing-system/crates/prose-check/tests/fixtures/clean
+env_file=/tmp/c9-survey/nocolor/env-set-1.env
+env.NO_COLOR=1
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

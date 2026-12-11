@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "prose-check",
+    "version": "0.1.0"
+  },
+  "result": "fail",
+  "partial": false,
+  "fail_level": "error",
+  "files": {
+    "markdown": 8,
+    "frontmatter": 6
+  },
+  "engines": {
+    "native": {
+      "status": "ran"
+    },
+    "vale": {
+      "status": "off",
+      "mode": "off"
+    }
+  },
+  "counts": {
+    "error": 14,
+    "warning": 1,
+    "suggestion": 0
+  },
+  "findings": [
+    {
+      "path": "docs/disclosure.md",
+      "line": 6,
+      "column": 9,
+      "severity": "error",
+      "rule": "disclosure.address",
+      "engine": "native",
+      "message": "an IP address or CIDR; never record addresses (use a documentation range like 192.0.2.0/24 in examples)",
+      "match": null
+    },
+    {
+      "path": "docs/disclosure.md",
+      "line": 7,
+      "column": 4,
+      "severity": "error",
+      "rule": "disclosure.home-path",
+      "engine": "native",
+      "message": "a personal home path; use ~ or a placeholder such as /Users/<name>",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 1,
+      "column": null,
+      "severity": "error",
+      "rule": "frontmatter.required",
+      "engine": "native",
+      "message": "missing required key 'summary'",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 2,
+      "column": null,
+      "severity": "error",
+      "rule": "id.pattern",
+      "engine": "native",
+      "message": "id 'fx-bad' does not match ^[A-Z][A-Z0-9]*(-[A-Z0-9]+)+$",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 2,
+      "column": null,
+      "severity": "error",
+      "rule": "id.prefix",
+      "engine": "native",
+      "message": "id 'fx-bad' does not start with FX-",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 5,
+      "column": null,
+      "severity": "error",
+      "rule": "frontmatter.status",
+      "engine": "native",
+      "message": "status 'wip' is not one of: draft, proposed, accepted, active, done, deferred, superseded, historical",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 7,
+      "column": null,
+      "severity": "error",
+      "rule": "frontmatter.date-order",
+      "engine": "native",
+      "message": "updated 2026-12-09 is before created 2026-12-10",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 8,
+      "column": null,
+      "severity": "error",
+      "rule": "id.reference",
+      "engine": "native",
+      "message": "'related' entry 'wiki/good.md' is not a page ID; it holds IDs, never slugs or paths",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 8,
+      "column": null,
+      "severity": "error",
+      "rule": "id.unresolved",
+      "engine": "native",
+      "message": "'FX-MISSING' names no page in the checked set",
+      "match": null
+    },
+    {
+      "path": "wiki/bad.md",
+      "line": 9,
+      "column": null,
+      "severity": "warning",
+      "rule": "frontmatter.unknown-key",
+      "engine": "native",
+      "message": "key 'owner' is not in the page profile",
+      "match": null
+    },
+    {
+      "path": "wiki/duplicate.md",
+      "line": 2,
+      "column": null,
+      "severity": "error",
+      "rule": "id.duplicate",
+      "engine": "native",
+      "message": "id 'FX-GOOD' is also used by wiki/good.md",
+      "match": null
+    },
+    {
+      "path": "wiki/duplicate.md",
+      "line": 7,
+      "column": null,
+      "severity": "error",
+      "rule": "frontmatter.date",
+      "engine": "native",
+      "message": "'created' must be a plain date (YYYY-MM-DD); a note goes in a YAML comment",
+      "match": null
+    },
+    {
+      "path": "wiki/duplicate.md",
+      "line": 9,
+      "column": null,
+      "severity": "error",
+      "rule": "id.reference",
+      "engine": "native",
+      "message": "'related' must be a list of page IDs",
+      "match": null
+    },
+    {
+      "path": "wiki/good.md",
+      "line": 2,
+      "column": null,
+      "severity": "error",
+      "rule": "id.duplicate",
+      "engine": "native",
+      "message": "id 'FX-GOOD' is also used by wiki/duplicate.md",
+      "match": null
+    },
+    {
+      "path": "wiki/no-front-matter.md",
+      "line": 1,
+      "column": null,
+      "severity": "error",
+      "rule": "frontmatter.missing",
+      "engine": "native",
+      "message": "page has no front matter; every page except a README carries the profile",
+      "match": null
+    }
+  ],
+  "errors": []
+}

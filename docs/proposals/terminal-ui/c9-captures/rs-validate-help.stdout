@@ -1,0 +1,23 @@
+usage: rs-validate <command> [options] [paths]
+
+Commands:
+  data [ROOT]       the schemas in ROOT/schemas and the data in ROOT/data (default ROOT: .)
+  units PATH...     Markdown front matter as resource units; directories are walked for *.md
+  rows PATH...      JSON Lines files of node-row/0.1 and edge-row/0.1 records
+
+Options:
+  --json                  print a findings/0.1 JSON document instead of text
+  --strict                warnings fail the run too
+  --profile ID            units: check every file with this profile (default: by its `schema`)
+  --profile-file PATH     units: add a profile from a unit-profile/0.1 TOML file (repeatable)
+  --resolve-relations     units: report relationship target findings
+  --namespace NAME        units: emit an inventory for one directory and a registered namespace
+  --repository OWNER/REPO units: attest source bytes against HEAD
+  --generation ID         units: owner-assigned generation for --repository
+  --whole-graph           rows: require edges to join nodes even if no node row was supplied
+  --safe                  units or rows: omit flagged inputs and render shared findings
+  -h, --help              this help
+  -V, --version           the version
+
+Exit codes: 0 valid; 1 errors found (or warnings, with --strict); 2 usage error; 3 some input
+could not be read, so the result is partial.

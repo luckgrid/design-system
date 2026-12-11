@@ -1,0 +1,2 @@
+error RS-IO-UNREADABLE fixtures/no-such-dir: no such file or directory
+rs-validate units: 3 checked, 1 skipped, 1 errors, 0 warnings, partial

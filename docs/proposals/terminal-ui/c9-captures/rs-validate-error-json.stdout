@@ -1,0 +1,26 @@
+{
+  "schema_version": "findings/0.1",
+  "tool": "rs-validate",
+  "tool_version": "0.1.0",
+  "command": "units",
+  "ok": false,
+  "partial": false,
+  "exit_code": 1,
+  "strict": false,
+  "counts": {
+    "checked": 1,
+    "skipped": 0,
+    "errors": 1,
+    "warnings": 0
+  },
+  "findings": [
+    {
+      "code": "RS-UNIT-MISSING",
+      "severity": "error",
+      "message": "`summary` is required by wiki-0.1",
+      "path": "fixtures/units/wiki/invalid/missing-summary.md",
+      "line": 2,
+      "pointer": "/summary"
+    }
+  ]
+}

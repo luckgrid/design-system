@@ -1,0 +1,7 @@
+name=prose-check-usage-plain
+cwd=/tmp/c9-survey
+argv=/agent/repos/writing-system/target/debug/prose-check --nope
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=2

@@ -1,0 +1,8 @@
+name=nocolor-rs-validate-set-empty
+cwd=/agent/repos/resources-system
+argv=/agent/repos/resources-system/target/debug/rs-validate data .
+env_file=/tmp/c9-survey/nocolor/env-set-empty.env
+env.NO_COLOR=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

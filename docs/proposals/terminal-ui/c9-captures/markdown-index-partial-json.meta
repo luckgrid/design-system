@@ -1,0 +1,7 @@
+name=markdown-index-partial-json
+cwd=/tmp/c9-survey
+argv=/agent/repos/tools/target/debug/markdown-index build /tmp/c9-survey/fixtures/md-index-partial --db /tmp/c9-survey/scratch/md-partial-json.sqlite --json
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=2

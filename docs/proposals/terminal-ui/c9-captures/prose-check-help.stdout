@@ -1,0 +1,22 @@
+prose-check: Luckgrid's prose rules over a repository's Markdown
+
+Usage: prose-check [OPTIONS] [ROOT]
+
+ROOT defaults to the current directory. The config is ROOT/.prose-check.toml when it exists.
+
+Options:
+  --json                    Print one JSON document (schema_version 1) instead of lines
+  --ci-summary              Print aggregate counts and status only
+  --config PATH             Use this config file
+  --vale MODE               auto (default), require or off; PROSE_CHECK_VALE sets the default
+  --vale-config PATH        Vale configuration (default: the config's [vale] config)
+  --vale-bin PATH           Vale executable (default: $VALE, then vale)
+  --fail-level LEVEL        error (default), warning or suggestion
+  -h, --help                Print this help
+  -V, --version             Print the version
+
+Exit status: 0 pass, 1 fail, 2 usage error.
+
+Examples:
+  prose-check
+  prose-check --json --vale require --vale-config prose/vale.ini .

@@ -1,0 +1,7 @@
+name=rs-validate-error-plain
+cwd=/agent/repos/resources-system
+argv=/agent/repos/resources-system/target/debug/rs-validate units --profile wiki-0.1 fixtures/units/wiki/invalid/missing-summary.md
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=1

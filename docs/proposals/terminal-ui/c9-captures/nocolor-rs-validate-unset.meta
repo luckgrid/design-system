@@ -1,0 +1,8 @@
+name=nocolor-rs-validate-unset
+cwd=/agent/repos/resources-system
+argv=/agent/repos/resources-system/target/debug/rs-validate data .
+env_file=/tmp/c9-survey/nocolor/env-unset.env
+env.# NO_COLOR deliberately unset by capture harness
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

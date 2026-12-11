@@ -1,0 +1,7 @@
+name=rs-validate-help
+cwd=/tmp/c9-survey
+argv=/agent/repos/resources-system/target/debug/rs-validate --help
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

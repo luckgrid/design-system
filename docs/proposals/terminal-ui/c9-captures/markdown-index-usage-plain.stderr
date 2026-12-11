@@ -1,0 +1,22 @@
+markdown-index: missing command
+
+usage: markdown-index build ROOT --db PATH [options]
+
+Indexes the Markdown files under ROOT into the SQLite file PATH. Only an earlier index at PATH
+is replaced; a build never writes to ROOT's sources.
+The JSON summary and index metadata use partial=true when inputs were skipped or incomplete.
+Exit codes: 0 complete or allowed partial, 1 failed or refused, 2 usage, 3 partial.
+  --db PATH          the index file to write
+  --allow-partial    return 0 for a published partial index; still mark it partial
+  --relation FIELD   also read front matter FIELD as a relationship (repeatable);
+                     defaults: parent, related, depends_on, produces, blocked_by
+  --no-default-relations
+                     read only the fields named with --relation
+  --resource-validator PATH
+                     use the trusted Resources System validator and its shared-output inventory
+  --namespace NAME   registered namespace for the resource inventory
+  --repository NAME  owner/repository for a Git-backed inventory
+  --generation ID    owner-assigned repository generation, required with --repository
+  --thread-register PATH
+                     a page whose register tables define threads (repeatable): a path
+                     relative to ROOT, or a file name; default: threads.md

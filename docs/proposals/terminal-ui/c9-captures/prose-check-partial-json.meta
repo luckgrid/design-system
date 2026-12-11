@@ -1,0 +1,7 @@
+name=prose-check-partial-json
+cwd=/tmp/c9-survey
+argv=/agent/repos/writing-system/target/debug/prose-check --json --vale auto /agent/repos/writing-system/crates/prose-check/tests/fixtures/clean
+env_file=
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=1

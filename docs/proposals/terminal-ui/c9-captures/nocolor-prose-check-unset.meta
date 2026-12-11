@@ -1,0 +1,8 @@
+name=nocolor-prose-check-unset
+cwd=/tmp/c9-survey
+argv=/agent/repos/writing-system/target/debug/prose-check --vale off /agent/repos/writing-system/crates/prose-check/tests/fixtures/clean
+env_file=/tmp/c9-survey/nocolor/env-unset.env
+env.# NO_COLOR deliberately unset by capture harness
+stdout_escapes=CLEAN
+stderr_escapes=CLEAN
+exit=0

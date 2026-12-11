@@ -23,7 +23,7 @@ The questions are (1) what reusable contracts belong in Design System, (2) which
 8. [Discovery record](discovery-2026-11-18.md): session provenance and handoff context.
 9. [Review record](review-2026-11-20.md): the pre-merge review pass, its corrections and rechecked versions.
 10. [C9 output survey](c9-output-survey.md) (2026-12-11): plain/JSON/partial/error captures for `markdown-index`, `rs-validate` and `prose-check`; `NO_COLOR` matrix; escape and clipboard safety; DS-R03 and DS-R04. `site-kit` and `wb` deferred to guest/CI. Captures under [c9-captures/](c9-captures/).
-11. [System-alignment pivot audit](../../records/2026-12-11-system-alignment-pivot-audit.md) (TH-45).
+11. System-alignment pivot audit (`docs/records/2026-12-11-system-alignment-pivot-audit.md`) (TH-45).
 
 ## Existing authorities that must not be silently changed
 

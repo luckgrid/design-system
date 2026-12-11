@@ -1,0 +1,8 @@
+clipboard_safety_check=1
+method=binary strings + source ripgrep; patterns are whole-token (no substring false positives)
+--- markdown-index ---
+result=none (no clipboard reads/writes, no OSC 52)
+--- rs-validate ---
+result=none (no clipboard reads/writes, no OSC 52)
+--- prose-check ---
+result=none (no clipboard reads/writes, no OSC 52)

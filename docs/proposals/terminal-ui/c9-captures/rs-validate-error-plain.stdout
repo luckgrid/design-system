@@ -1,2 +1,0 @@
-error RS-UNIT-MISSING fixtures/units/wiki/invalid/missing-summary.md:2 /summary: `summary` is required by wiki-0.1
-rs-validate units: 1 checked, 0 skipped, 1 errors, 0 warnings

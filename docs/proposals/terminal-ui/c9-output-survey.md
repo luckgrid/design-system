@@ -10,7 +10,7 @@
 | Repo | Path | Ref | Notes |
 | --- | --- | --- | --- |
 | Tools | `/agent/repos/tools` | `dee95b6` on `bootstrap/monorepo-md-index` | Matches requested dee95b6 |
-| Resources System | `/agent/repos/resources-system` | `1859554` on `main` (squash of Resources #1; survey binaries at fe639fd tip) | landed 2026-12-11 |
+| Resources System | `/agent/repos/resources-system` | `fe639fd` on `bootstrap/schemas-validator` | `main` is still the init commit only; bootstrap not merged |
 | Writing System | `/agent/repos/writing-system` | `b62ac09` on `main` | |
 | Design System (context only) | `/agent/repos/design-system` | `fc82586` (TUI-007 landed) | Survey artifacts live here under `/tmp/c9-survey/`; no guest clone of site-kit/wb |
 
